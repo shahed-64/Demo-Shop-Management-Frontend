@@ -8,7 +8,7 @@ import router from '../router'
 
 const LIVE_API = (
   import.meta.env.VITE_API_BASE_URL ||
-  'https://shop.shahedislam.xyz/api'
+  'https://demo.shop.shahedislam.xyz/api'
 ).replace(/\/+$/, '')
 
 const isDesktop = Boolean(window.desktop?.isDesktop)
